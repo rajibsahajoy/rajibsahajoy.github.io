@@ -4,7 +4,7 @@
 
 Welcome to my engineering portfolio. I am an electrical and electronics engineer based in Norway, with professional experience in hardware R&D, industrial automation, telecommunications, electrical infrastructure and renewable energy technology.
 
-I will join **OSO Hotwater AS as a Product Development Engineer on 7 December 2026**.
+I am joining **OSO Hotwater AS as a Product Development Engineer on 7 December 2026**.
 
 ## About Me
 
